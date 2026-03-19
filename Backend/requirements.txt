@@ -1,0 +1,21 @@
+# ── Drowsiness Detector — Python Dependencies ────────────────────────────────
+# Install with:  pip install -r requirements.txt
+
+# Web framework & WebSocket server
+fastapi==0.111.0
+uvicorn[standard]==0.29.0
+websockets==12.0
+
+# Computer vision & face mesh
+opencv-python==4.9.0.80
+mediapipe==0.10.14
+
+# Numerical computing
+numpy==1.26.4
+scipy==1.13.0
+
+# Optional: audio alerts
+pygame==2.5.2
+
+# Utilities
+python-multipart==0.0.9    # for FastAPI file uploads if needed
